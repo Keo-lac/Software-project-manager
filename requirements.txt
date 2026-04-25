@@ -1,0 +1,2 @@
+# Không cần cài pip package nào vì tkinter là built-in
+# File này để reference - tkinter đã bao gồm trong Python
